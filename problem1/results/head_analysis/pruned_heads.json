@@ -1,0 +1,10 @@
+{
+  "pruned_heads": [
+    "deccross_L0_h0",
+    "enc_L0_h2",
+    "deccross_L0_h3",
+    "decself_L0_h1",
+    "decself_L0_h0",
+    "decself_L0_h2"
+  ]
+}

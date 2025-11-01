@@ -1,0 +1,4 @@
+Input:  8 8 1 10 6 2 5
+Target: 1506
+Pred:   1506
+Correct: True

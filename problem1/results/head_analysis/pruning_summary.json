@@ -1,0 +1,7 @@
+{
+  "baseline": 0.889,
+  "threshold": 0.005,
+  "prunable_heads": 6,
+  "total_heads": 24,
+  "prunable_percentage": 0.25
+}

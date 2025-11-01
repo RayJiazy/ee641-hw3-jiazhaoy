@@ -1,0 +1,4 @@
+Input:  3 0 3 10 1 9 2
+Target: 0495
+Pred:   0495
+Correct: True

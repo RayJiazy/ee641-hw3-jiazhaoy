@@ -1,0 +1,236 @@
+{
+  "encoder": [
+    [
+      {
+        "entropy": 0.2810429632663727,
+        "diag_attn": 0.1388833373785019,
+        "row_max_mean": 0.8950657248497009,
+        "concentration": 0.8550371527671814,
+        "Lq": 7,
+        "Lk": 7,
+        "num_samples": 100
+      },
+      {
+        "entropy": 0.36044567823410034,
+        "diag_attn": 0.7940137386322021,
+        "row_max_mean": 0.8707178831100464,
+        "concentration": 0.8094271421432495,
+        "Lq": 7,
+        "Lk": 7,
+        "num_samples": 100
+      },
+      {
+        "entropy": 0.3522804379463196,
+        "diag_attn": 0.006076707970350981,
+        "row_max_mean": 0.8632868528366089,
+        "concentration": 0.8187018632888794,
+        "Lq": 7,
+        "Lk": 7,
+        "num_samples": 100
+      },
+      {
+        "entropy": 0.3345372676849365,
+        "diag_attn": 0.2659255564212799,
+        "row_max_mean": 0.8707098364830017,
+        "concentration": 0.81671541929245,
+        "Lq": 7,
+        "Lk": 7,
+        "num_samples": 100
+      }
+    ],
+    [
+      {
+        "entropy": 0.18315544724464417,
+        "diag_attn": 0.08595824986696243,
+        "row_max_mean": 0.929029107093811,
+        "concentration": 0.8983253836631775,
+        "Lq": 7,
+        "Lk": 7,
+        "num_samples": 100
+      },
+      {
+        "entropy": 0.42076733708381653,
+        "diag_attn": 0.6015861630439758,
+        "row_max_mean": 0.8410850167274475,
+        "concentration": 0.7755212187767029,
+        "Lq": 7,
+        "Lk": 7,
+        "num_samples": 100
+      },
+      {
+        "entropy": 0.15257614850997925,
+        "diag_attn": 0.046881303191185,
+        "row_max_mean": 0.9436144828796387,
+        "concentration": 0.9177845120429993,
+        "Lq": 7,
+        "Lk": 7,
+        "num_samples": 100
+      },
+      {
+        "entropy": 0.4697754383087158,
+        "diag_attn": 0.31197652220726013,
+        "row_max_mean": 0.831671416759491,
+        "concentration": 0.7555761933326721,
+        "Lq": 7,
+        "Lk": 7,
+        "num_samples": 100
+      }
+    ]
+  ],
+  "decoder_self": [
+    [
+      {
+        "entropy": 0.010725305415689945,
+        "diag_attn": 0.7803372144699097,
+        "row_max_mean": 0.995688259601593,
+        "concentration": 0.9932419657707214,
+        "Lq": 3,
+        "Lk": 3,
+        "num_samples": 100
+      },
+      {
+        "entropy": 0.012727068737149239,
+        "diag_attn": 0.8650259375572205,
+        "row_max_mean": 0.996126115322113,
+        "concentration": 0.9934358596801758,
+        "Lq": 3,
+        "Lk": 3,
+        "num_samples": 100
+      },
+      {
+        "entropy": 0.0021406104788184166,
+        "diag_attn": 0.9075963497161865,
+        "row_max_mean": 0.9990652203559875,
+        "concentration": 0.9986225366592407,
+        "Lq": 3,
+        "Lk": 3,
+        "num_samples": 100
+      },
+      {
+        "entropy": 0.0188454557210207,
+        "diag_attn": 0.5443003177642822,
+        "row_max_mean": 0.9909888505935669,
+        "concentration": 0.9878379106521606,
+        "Lq": 3,
+        "Lk": 3,
+        "num_samples": 100
+      }
+    ],
+    [
+      {
+        "entropy": 0.008340620435774326,
+        "diag_attn": 0.7079840302467346,
+        "row_max_mean": 0.9965398907661438,
+        "concentration": 0.9949143528938293,
+        "Lq": 3,
+        "Lk": 3,
+        "num_samples": 100
+      },
+      {
+        "entropy": 0.012410962022840977,
+        "diag_attn": 0.7312548160552979,
+        "row_max_mean": 0.9945268034934998,
+        "concentration": 0.9923569560050964,
+        "Lq": 3,
+        "Lk": 3,
+        "num_samples": 100
+      },
+      {
+        "entropy": 5.5262041470660606e-11,
+        "diag_attn": 1.0,
+        "row_max_mean": 1.0,
+        "concentration": 1.0,
+        "Lq": 3,
+        "Lk": 3,
+        "num_samples": 100
+      },
+      {
+        "entropy": 0.005959495902061462,
+        "diag_attn": 0.6647170186042786,
+        "row_max_mean": 0.9980505108833313,
+        "concentration": 0.9967138767242432,
+        "Lq": 3,
+        "Lk": 3,
+        "num_samples": 100
+      }
+    ]
+  ],
+  "decoder_cross": [
+    [
+      {
+        "entropy": 0.3967324197292328,
+        "diag_attn": null,
+        "row_max_mean": 0.8397363424301147,
+        "concentration": 0.7810919880867004,
+        "Lq": 3,
+        "Lk": 7,
+        "num_samples": 100
+      },
+      {
+        "entropy": 0.2365764081478119,
+        "diag_attn": null,
+        "row_max_mean": 0.9062272310256958,
+        "concentration": 0.8660786151885986,
+        "Lq": 3,
+        "Lk": 7,
+        "num_samples": 100
+      },
+      {
+        "entropy": 0.5366643667221069,
+        "diag_attn": null,
+        "row_max_mean": 0.7864665389060974,
+        "concentration": 0.7111558318138123,
+        "Lq": 3,
+        "Lk": 7,
+        "num_samples": 100
+      },
+      {
+        "entropy": 0.45298731327056885,
+        "diag_attn": null,
+        "row_max_mean": 0.8174114227294922,
+        "concentration": 0.7455433011054993,
+        "Lq": 3,
+        "Lk": 7,
+        "num_samples": 100
+      }
+    ],
+    [
+      {
+        "entropy": 0.3503658175468445,
+        "diag_attn": null,
+        "row_max_mean": 0.844176709651947,
+        "concentration": 0.7936118841171265,
+        "Lq": 3,
+        "Lk": 7,
+        "num_samples": 100
+      },
+      {
+        "entropy": 0.1396721452474594,
+        "diag_attn": null,
+        "row_max_mean": 0.940102219581604,
+        "concentration": 0.9146683812141418,
+        "Lq": 3,
+        "Lk": 7,
+        "num_samples": 100
+      },
+      {
+        "entropy": 0.23355340957641602,
+        "diag_attn": null,
+        "row_max_mean": 0.9002462029457092,
+        "concentration": 0.8588932156562805,
+        "Lq": 3,
+        "Lk": 7,
+        "num_samples": 100
+      },
+      {
+        "entropy": 0.7174280881881714,
+        "diag_attn": null,
+        "row_max_mean": 0.6973190307617188,
+        "concentration": 0.5993741154670715,
+        "Lq": 3,
+        "Lk": 7,
+        "num_samples": 100
+      }
+    ]
+  ]
+}

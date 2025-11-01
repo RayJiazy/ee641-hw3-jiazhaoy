@@ -1,0 +1,4 @@
+Input:  3 9 6 10 3 5 3
+Target: 0749
+Pred:   0749
+Correct: True
